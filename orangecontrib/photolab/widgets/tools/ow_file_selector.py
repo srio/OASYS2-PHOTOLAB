@@ -28,7 +28,7 @@ class OWFileSelector(OWPhotolabWidget):
     maintainer = "Manuel Sanchez del Rio"
     maintainer_email = "msanchezdelrio@gmail.com"
     priority = 10
-    category = "Tools"
+    category = ""
     keywords = ["data", "file", "load", "read"]
 
 

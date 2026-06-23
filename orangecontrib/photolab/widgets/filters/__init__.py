@@ -1,7 +1,7 @@
 
 # Category description for the widget registry
 
-NAME = "Filters"
+NAME = "PhotoLab \u23F5 Filters"
 
 DESCRIPTION = "Widgets for Photoclub/Filters"
 

@@ -30,7 +30,7 @@ class OWSketch(OWWidget):
     maintainer = "Manuel Sanchez del Rio"
     maintainer_email = "msanchezdelrio@gmail.com"
     priority = 10
-    category = "Filters"
+    category = ""
     keywords = ["data", "view"]
 
     want_main_area = 1

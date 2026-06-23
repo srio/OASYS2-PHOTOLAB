@@ -30,7 +30,7 @@ class OWFileViewer(OWWidget):
     maintainer = "Manuel Sanchez del Rio"
     maintainer_email = "msanchezdelrio@gmail.com"
     priority = 15
-    category = "Tools"
+    category = ""
     keywords = ["data", "view"]
 
     want_main_area = 1

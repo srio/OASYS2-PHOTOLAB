@@ -1,7 +1,7 @@
 
 # Category description for the widget registry
 
-NAME = "Viewers"
+NAME = "PhotoLab \u23F5 Viewers"
 
 DESCRIPTION = "Widgets for Photoclub/Viewers"
 

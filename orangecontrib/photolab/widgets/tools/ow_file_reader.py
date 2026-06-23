@@ -25,7 +25,7 @@ class OWFileReader(OWWidget):
     maintainer = "Manuel Sanchez del Rio"
     maintainer_email = "msanchezdelrio@gmail.com"
     priority = 5
-    category = "Tools"
+    category = ""
     keywords = ["data", "view"]
 
     class Outputs:
